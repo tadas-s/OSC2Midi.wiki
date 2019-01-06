@@ -24,7 +24,7 @@ multifader with name `/midi/cc/73/75/70/72` will allow controlling all four ADSR
 
 ## To be implemented / ideas
 
-`/midi/channel` + 1 float argument
+`/midi/channel` + 1 integer argument
 
 Set default channel to argument.
 
